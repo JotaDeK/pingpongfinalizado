@@ -1,0 +1,19 @@
+PING PONG - eventos de teclado
+Realizado por Johan Stiven Gonzalez Hernandez - Computacion grafica
+
+COMO EJECUTAR
+  pip install -r requirements.txt
+  python main.py
+
+CONTROLES
+  Jugador 1 (izquierda): W A S D
+  Jugador 2 (derecha):   flechas del teclado
+  ESC o P: pausa  |  Q (en pausa): volver al menú
+  Menú: W/S o flechas + ENTER (también funciona el mouse)
+
+ARCHIVOS
+  main.py              juego completo (inicio, menú, instrucciones, partida)
+  generar_recursos.py  crea las imágenes y sonidos (solo si borras las carpetas)
+  imagenes/            sprites, fondos y botones del menú
+  sonidos/             efectos de rebote, gol, set, victoria y menú
+  teclado.py, formas.py  ejercicios anteriores (sin cambios)
